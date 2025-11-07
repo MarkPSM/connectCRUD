@@ -20,7 +20,7 @@ SET time_zone = "+00:00";
 -- Base de Dados: `connect`
 --
 CREATE DATABASE IF NOT EXISTS `connect` DEFAULT CHARACTER SET latin1 COLLATE latin1_swedish_ci;
-USE `connect+`;
+USE `connect`;
 
 -- --------------------------------------------------------
 
